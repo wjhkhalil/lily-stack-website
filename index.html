@@ -4,54 +4,62 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lily Stack: Frog Climb Race</title>
-<meta name="description" content="Race three rival frogs up a waterfall. Collect lily pads, stack them on your back and climb to the top.">
+<meta name="description" content="Race three rival frogs up a waterfall. Collect lily pads, stack them on your back and climb to the golden lily.">
 <meta property="og:title" content="Lily Stack: Frog Climb Race">
-<meta property="og:description" content="Race three rival frogs up a waterfall. Collect lily pads, stack them on your back and climb to the top.">
+<meta property="og:description" content="Race three rival frogs up a waterfall. Collect lily pads, stack them on your back and climb to the golden lily.">
 <meta property="og:image" content="https://wjhkhalil.github.io/lily-stack-website/img/share.jpg">
-<meta name="theme-color" content="#2a98a7">
+<meta name="theme-color" content="#4a1fc4">
 <link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/titanone.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="fall">
-<div class="wrap top"><a class="brand" href="./"><img src="img/icon.webp" alt="" width="40" height="40">Lily Stack</a><nav><a href="#play">How to play</a><a href="privacy.html">Privacy</a></nav></div>
-<div class="wrap hero">
-<div><h1 class="mark" aria-label="Lily Stack"><span>LILY</span><span>STACK</span></h1>
-<p class="lead">Race three rival frogs up a waterfall, one lily pad at a time.</p>
-<span class="soon">Coming soon to Google Play</span></div>
-<div class="phone"><img src="img/climb.webp" alt="Four frogs laying coloured lily pads on stalks to climb a waterfall" width="506" height="900"></div>
+<header class="sky">
+<div class="wrap top"><a class="brand" href="./"><img src="img/icon.webp" alt="" width="44" height="44">Lily Stack</a><nav><a href="#play">Play</a><a href="#worlds">Places</a><a href="#hats">Hats</a></nav></div>
+<div class="hero">
+<img class="float" src="img/pad-coral.webp" alt="" width="150" height="110" style="left:6%;top:16%;width:clamp(60px,9vw,130px)">
+<img class="float" src="img/pad-blue.webp" alt="" width="150" height="110" style="right:6%;top:10%;width:clamp(56px,8vw,120px);animation-delay:-2s">
+<img class="float far" src="img/pad-green.webp" alt="" width="150" height="110" style="left:13%;top:58%;width:clamp(70px,10vw,150px);animation-delay:-4s">
+<img class="float far" src="img/pad-violet.webp" alt="" width="150" height="110" style="right:12%;top:52%;width:clamp(70px,10vw,150px);animation-delay:-5.5s">
+<h1>Lily<br>Stack</h1>
+<p class="lead">Hop, stack and race three rival frogs up the waterfall.</p>
+<span class="soon">Coming soon to Google Play</span>
+<div class="stage"><img class="king" src="img/hero.webp" alt="A green frog in a golden crown sitting on a giant pink and gold lily" width="1100" height="651"></div>
 </div>
+<svg class="wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path fill="#fbf5ff" fill-opacity=".45" d="M0 50c180-50 360-50 540-10s420 60 620 10 220-30 280-20v100H0z"/><path fill="#fbf5ff" d="M0 80c200 40 380 40 600 0s440-50 640-10 160 30 200 20v40H0z"/></svg>
 </header>
 <main>
-<section id="play"><div class="wrap">
-<h2>Collect, climb, get there first</h2>
-<ol class="steps">
-<li><div class="pad" style="--c:#5fb52f"></div><h3>Collect your colour</h3><p>Drag to hop around the pool. Every green pad you touch goes on your back.</p></li>
-<li><div class="pad" style="--c:#4d8dff"></div><h3>Lay your pads</h3><p>Hop up a stalk and your stack becomes the steps. Cover a rival's pads with yours.</p></li>
-<li><div class="pad" style="--c:#ffb400"></div><h3>Reach the top</h3><p>Climb from pool to pool. The first frog on the golden lily wins.</p></li>
+<section class="how wrap" id="play">
+<h2>Big stack, fast frog</h2>
+<ol>
+<li><div class="disc" style="--c:var(--sky)"><img src="img/collect.webp" alt="A hopping frog collecting green lily pads" loading="lazy"></div><h3>Collect your colour</h3><p>Hop through the pool and scoop up every green pad.</p></li>
+<li><div class="disc" style="--c:var(--sun)"><img src="img/stack.webp" alt="A frog in a straw hat with a tall stack of lily pads on its back" loading="lazy"></div><h3>Climb on your stack</h3><p>Your pads turn into steps as you hop up the stalks.</p></li>
+<li><div class="disc" style="--c:var(--lime)"><img src="img/lily.webp" alt="The golden lily" loading="lazy"></div><h3>Win the golden lily</h3><p>Be the first frog to reach the very top.</p></li>
 </ol>
-</div></section>
-<section class="twist"><div class="wrap">
-<h2>It's never a quiet pond</h2>
-<div class="twists">
-<div class="main"><h3>Use your tongue</h3><p>Tap to grab up to three pads right off a rival's back. Nobody close enough? It pulls in nearby pads instead.</p></div>
-<ul>
-<li><h3>Watch for the heron</h3><p>When its shadow falls on you, move. A peck costs half your stack.</p></li>
-<li><h3>Race in the rain</h3><p>For a few seconds pads grow back fast and every frog speeds up.</p></li>
-<li><h3>Bump smaller stacks</h3><p>Carry more pads than a rival and you can knock theirs loose.</p></li>
-</ul>
+</section>
+<section class="night"><div class="wrap">
+<h2>Grab pads with your tongue</h2>
+<p class="sub">Snatch up to three pads right off a rival's back.</p>
+<img class="lick" src="img/tongue.webp" alt="A green frog shooting its long pink tongue at a coral frog carrying lily pads" loading="lazy">
+<div class="two">
+<div class="heron"><img src="img/heron.webp" alt="" loading="lazy"><h3>Dodge the heron</h3><p>See its shadow? Move, or lose half your stack.</p></div>
+<div class="rain"><img class="float" src="img/pad-gold.webp" alt="" width="150" height="110" style="right:12%;top:14%;width:120px"><img class="float" src="img/pad-green.webp" alt="" width="150" height="110" style="right:38%;top:30%;width:86px;animation-delay:-3s"><img class="float" src="img/pad-coral.webp" alt="" width="150" height="110" style="right:7%;top:50%;width:76px;animation-delay:-5s"><h3>Rush in the rain</h3><p>Pads grow back fast and every frog speeds up.</p></div>
 </div>
 </div></section>
-<section><div class="wrap">
-<h2>Four places to climb, and levels that never run out</h2>
-<div class="places">
-<figure><div class="phone"><img src="img/pond.webp" alt="Morning Pond level with bright blue water" width="506" height="900" loading="lazy"></div><figcaption>Morning Pond</figcaption></figure>
-<figure><div class="phone"><img src="img/sunset.webp" alt="Sunset Falls level in the rain" width="506" height="900" loading="lazy"></div><figcaption>Sunset Falls</figcaption></figure>
-<figure><div class="phone"><img src="img/blossom.webp" alt="Blossom Creek level as the heron strikes" width="506" height="900" loading="lazy"></div><figcaption>Blossom Creek</figcaption></figure>
-<figure><div class="phone"><img src="img/marsh.webp" alt="Moonlit Marsh level at night" width="506" height="900" loading="lazy"></div><figcaption>Moonlit Marsh</figcaption></figure>
+<section class="worlds" id="worlds">
+<h2 class="wrap">Four places to climb</h2>
+<div class="strip" tabindex="0" role="group" aria-label="Game screenshots">
+<figure style="--g:linear-gradient(#35c5d8,#1c8fb8)"><figcaption>Morning Pond</figcaption><img src="img/morning.webp" alt="Climbing with a big stack at Morning Pond" width="480" height="1067" loading="lazy"></figure>
+<figure style="--g:linear-gradient(#ffa04d,#f0622f)"><figcaption>Sunset Falls</figcaption><img src="img/sunset.webp" alt="Grabbing pads from a rival at Sunset Falls" width="480" height="1067" loading="lazy"></figure>
+<figure style="--g:linear-gradient(#ff8dc1,#e0418c)"><figcaption>Blossom Creek</figcaption><img src="img/blossom.webp" alt="The heron striking at Blossom Creek" width="480" height="1067" loading="lazy"></figure>
+<figure style="--g:linear-gradient(#5a63e8,#2b2a8f)"><figcaption>Moonlit Marsh</figcaption><img src="img/moonlit.webp" alt="Racing up the stalks at Moonlit Marsh" width="480" height="1067" loading="lazy"></figure>
 </div>
-</div></section>
+</section>
+<section class="hats" id="hats">
+<div class="wrap"><h2>Seven silly hats</h2><p>Win coins in races and dress up your frog.</p></div>
+<img src="img/hats.webp" alt="Seven frogs wearing a leaf, party hat, straw hat, flower, mushroom, wizard hat and crown" loading="lazy">
+</section>
 </main>
-<footer><div class="wrap"><span>© 2026 Lily Stack</span><nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://github.com/wjhkhalil/lily-stack-website/issues">Contact</a></nav></div></footer>
+<footer class="end"><div class="wrap"><h2>See you at the top!</h2><span class="soon">Coming soon to Google Play</span><div class="foot"><span>© 2026 Lily Stack</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://github.com/wjhkhalil/lily-stack-website/issues">Contact</a></div></div></footer>
 </body>
 </html>
